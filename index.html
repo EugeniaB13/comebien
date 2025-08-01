@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Come Bien - Inicio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Viga&family=Poppins:wght@200;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    /* Ajustes específicos para esta versión del hero */
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: space-between;
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: 0 auto;
+      background: radial-gradient(circle at 30% 40%, #e0faf4 0%, #f0f7f7 80%);
+      border-radius: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero-text {
+      flex: 1 1 450px;
+      min-width: 280px;
+    }
+    .hero-text h1 {
+      font-family: 'Viga', sans-serif;
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+      line-height: 1.1;
+      color: #1f5f4f;
+    }
+    .hero-text .highlight {
+      color: #16a083;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      margin: 18px 0;
+      color: #444;
+      max-width: 500px;
+    }
+    .btn-hero {
+      display: inline-block;
+      background: #16a083;
+      color: #fff;
+      padding: 14px 26px;
+      border-radius: 30px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-decoration: none;
+      transition: filter .25s ease;
+    }
+    .btn-hero:hover {
+      filter: brightness(1.1);
+    }
+    .hero-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+    .feature-card {
+      background: #fff;
+      flex: 1 1 140px;
+      padding: 14px 18px;
+      border-radius: 12px;
+      box-shadow: 0 16px 35px -5px rgba(22, 160, 131, .15);
+      font-size: .9rem;
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    .feature-card img {
+      width: 32px;
+      height: 32px;
+      object-fit: contain;
+    }
+    .feature-card .text {
+      flex: 1;
+    }
+    .hero-image-wrapper {
+      flex: 1 1 360px;
+      position: relative;
+      min-width: 260px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .hero-image-wrapper img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 18px;
+      object-fit: cover;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .12);
+      transition: transform .3s ease;
+    }
+    .hero-image-wrapper img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Sección rápida de testimonios debajo */
+    .mini-testimonials {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 50px auto 20px;
+      max-width: 1100px;
+      padding: 0 20px;
+      justify-content: center;
+    }
+    .mini-testimonial {
+      background: #fff;
+      padding: 16px 18px;
+      border-radius: 14px;
+      flex: 1 1 280px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+      position: relative;
+      font-size: .9rem;
+    }
+    .mini-testimonial .stars {
+      color: #f5b342;
+      margin-bottom: 6px;
+      font-size: .9rem;
+    }
+    .mini-testimonial .who {
+      font-weight: 600;
+      margin-top: 8px;
+      color: #2f5f4f;
+    }
+
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-text h1 {
+        font-size: 2.3rem;
+      }
+      .hero-features {
+        justify-content: center;
+      }
+      .feature-card {
+        flex: 1 1 200px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="https://comebien.mx/assets/img/logoCB.png" alt="Come Bien" style="width:55px; object-fit:contain;" />
+      <span style="margin-left:6px;">Come Bien</span>
+    </div>
+    <nav aria-label="Menú principal">
+      <div class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-links" id="links">
+        <a href="index.html" class="active">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="categorias.html">Categorías</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero nuevo -->
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <h1>Come Bien, <span class="highlight">vive con energía</span></h1>
+        <p>Un plato balanceado no es solo comida: es bienestar. Descubre nuestras recetas hechas con ingredientes frescos y pensadas para ti.</p>
+        <a class="btn-hero" href="menu.html">Ver menú saludable</a>
+
+        <div class="hero-features">
+          <div class="feature-card">
+            <img src="https://foodsys.io/wp-content/uploads/2024/02/pexels-yaroslav-shuraev-8851929-1024x683.jpg" alt="Fresco" />
+            <div class="text">
+              <strong>Ingredientes frescos</strong><br />
+              Directo del huerto.
+            </div>
+          </div>
+          <div class="feature-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC3WAZaWLkDJLJ2iGJiFWDGht70rppYYNdVg&s" alt="Balanceado" />
+            <div class="text">
+              <strong>Balance nutricional</strong><br />
+              Energía todo el día.
+            </div>
+          </div>
+          <div class="feature-card">
+            <img src="https://csaconsultores.com/wp-content/uploads/2025/02/seguridad-alimentaria-en-el-delivery-que-riesgos-existen-en-la-comida-a-domicilio.png" alt="Rápido" />
+            <div class="text">
+              <strong>Rápido y práctico</strong><br />
+              Listo para llevar.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper">
+        <img src="https://edenred.com.uy/wp-content/uploads/2023/09/como-armar-un-plato-saludable.jpg" alt="Plato saludable" />
+      </div>
+    </section>
+
+    <!-- Mini testimonios -->
+    <div class="mini-testimonials">
+      <div class="mini-testimonial">
+        <div class="stars">★★★★★</div>
+        <div>“Me siento con más energía desde que como aquí. Todo se siente fresco y real.”</div>
+        <div class="who">— Laura G.</div>
+      </div>
+      <div class="mini-testimonial">
+        <div class="stars">★★★★★</div>
+        <div>“Ahora entiendo qué estoy comiendo y por qué me hace bien. Súper recomendado.”</div>
+        <div class="who">— Jorge M.</div>
+      </div>
+      <div class="mini-testimonial">
+        <div class="stars">★★★★★</div>
+        <div>“Buen precio, buen sabor y sin sentirse pesado. Vuelvo seguido.”</div>
+        <div class="who">— Ana R.</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>Come Bien &copy; 2025. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

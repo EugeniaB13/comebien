@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Come Bien - Contacto</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- Menú -->
+  <header>
+    <div class="logo">
+      <img src="https://comebien.mx/assets/img/logoCB.png" alt="Logo Come Bien" />
+      <span>Come Bien</span>
+    </div>
+    <nav aria-label="Menú principal">
+      <div class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="links">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="nav-links" id="links">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="categorias.html">Categorías</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html" class="active">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section" id="contact">
+      <h2 class="section-title">Contáctanos</h2>
+      <div class="contact">
+        <div class="contact-info">
+          <h3>Ubicación</h3>
+          <p>Av. Saludable #123, Santo Domingo, República Dominicana</p>
+          <h3>Horario</h3>
+          <p>Lun - Vie: 8:00 am - 8:00 pm<br />Sáb: 9:00 am - 5:00 pm</p>
+          <h3>Teléfono</h3>
+          <p>+1 809 555 1234</p>
+        </div>
+        <div class="contact-form">
+          <h2>Escríbenos</h2>
+          <form id="form" novalidate>
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" placeholder="Tu nombre" required />
+              <div class="error" data-for="name"></div>
+            </div>
+            <div class="field">
+              <label for="email">Correo</label>
+              <input type="email" id="email" placeholder="correo@ejemplo.com" required />
+              <div class="error" data-for="email"></div>
+            </div>
+            <div class="field">
+              <label for="message">Mensaje</label>
+              <textarea id="message" rows="5" placeholder="¿En qué podemos ayudarte?" required></textarea>
+              <div class="error" data-for="message"></div>
+            </div>
+            <button type="submit" class="submit-btn">Enviar</button>
+            <div id="success" style="margin-top:8px; color: green; display:none;">Mensaje enviado. Gracias 😊</div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Come Bien &copy; 2025. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
